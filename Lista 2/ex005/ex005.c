@@ -97,14 +97,6 @@ int main() {
                 estrutura[controle4].consumoVinho = strtol(Nvinho, &resto, 10);
                 estrutura[controle4].total = strtof(Ntotal, &resto);
 
-                // printf("N com virgula char %s\n", Ntotal);
-
-                // printf("N com virgula float %f\n", estrutura[controle4].total);
-
-                // NCerveja[0] = '\0';
-                // Ndestilado[0] = '\0';
-                // Nvinho[0] = '\0';
-                // Ntotal[0] = '\0';
 
                 memset(NCerveja,0,sizeof(NCerveja));
                 memset(Ndestilado,0,sizeof(Ndestilado));
